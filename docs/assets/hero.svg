@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200">
+  <rect width="720" height="200" rx="16" fill="#0b1220"/>
+  <text x="36" y="62" font-family="monospace" font-size="30" fill="#7dd3fc">pilot-runner</text>
+  <text x="36" y="98" font-family="monospace" font-size="15" fill="#cbd5e1">probe ✗ ✗ ✓ ✓ ✓ → window open → launch → heartbeat ✓ → OK</text>
+  <text x="36" y="130" font-family="monospace" font-size="15" fill="#94a3b8">hung? kill fast · site down? fail fast · transient? retry once</text>
+  <text x="36" y="164" font-family="monospace" font-size="13" fill="#64748b">no more 600s hangs · no burned attempts · classified outcomes</text>
+</svg>
